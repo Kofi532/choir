@@ -1,0 +1,26 @@
+grace_prep_school/              # Project root (contains manage.py)
+├── grace_prep_school/          # Project configuration
+│   ├── __init__.py
+│   ├── settings.py             # Django settings - CONFIGURED
+│   ├── urls.py                 # Main URLs - CONFIGURED
+│   └── wsgi.py
+├── school_app/                 # Main application
+│   ├── __init__.py
+│   ├── admin.py                # NOT CONFIGURED (no models yet)
+│   ├── apps.py
+│   ├── models.py               # EMPTY (no database models)
+│   ├── tests.py
+│   ├── views.py                # COMPLETE - all views defined
+│   ├── urls.py                 # COMPLETE - all URLs mapped
+│   └── templates/              # App-specific templates
+│       └── school_app/
+│           ├── home.html       # COMPLETE
+│           ├── academics.html  # COMPLETE  
+│           ├── news_list.html  # COMPLETE
+│           └── contact.html    # COMPLETE
+├── templates/                  # Project-level templates
+│   └── base.html              # COMPLETE (main template)
+├── static/                     # Static files directory
+│   ├── css/                    # EMPTY (using CDN currently)
+│   └── images/                 # EMPTY
+└── db.sqlite3                  # Database file (auto-created)

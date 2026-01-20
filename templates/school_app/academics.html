@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+
+{% block title %}Academics - Grace Preparatory School{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-12">
+            <h1>Our Academic Programs</h1>
+            <p class="lead">Quality Education from Kindergarten to Junior High School</p>
+            
+            <div class="row mt-4">
+                {% for program in programs %}
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary">{{ program.title }}</h5>
+                            <p class="card-text">{{ program.description }}</p>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-md-6">
+                    <h3>Curriculum Highlights</h3>
+                    <ul class="list-group">
+                        <li class="list-group-item">English Language & Literature</li>
+                        <li class="list-group-item">Mathematics & Sciences</li>
+                        <li class="list-group-item">Social Studies</li>
+                        <li class="list-group-item">ICT & Digital Skills</li>
+                        <li class="list-group-item">Creative Arts</li>
+                        <li class="list-group-item">Physical Education</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h3>Academic Calendar</h3>
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Term 1: September - December</h5>
+                            <h5>Term 2: January - April</h5>
+                            <h5>Term 3: May - July</h5>
+                            <p class="mt-3">Holiday programs and remedial classes available</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
